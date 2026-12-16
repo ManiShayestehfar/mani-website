@@ -15,7 +15,7 @@ const SITE = {
   orcid: 'https://orcid.org/0009-0002-7898-2879'
   },
 
-  lastUpdated: '2 November 2026'
+  lastUpdated: '16 December 2026'
 };
 
 function escapeHtml(value) {
